@@ -44,7 +44,6 @@ literally just a collection of stamps that resonate with me (none made by me, ta
 <img width="99" height="56" alt="bliiuu" src="https://github.com/user-attachments/assets/d594a4f3-2417-4fc4-bcf6-5076b1a22f88" />
 <img width="99" height="51" alt="blu" src="https://github.com/user-attachments/assets/d0b2ca89-0e17-4acc-9f29-59467a8967c4" />
 <img width="99" height="55" alt="kinda blue" src="https://github.com/user-attachments/assets/84817c3b-e726-4700-8426-059f65d147d3" />
-<img width="99" height="56" alt="tm" src="https://github.com/user-attachments/assets/9271bd53-3445-48e8-88cb-9c9cc93b129c" />
 <img width="99" height="57" alt="ocennn" src="https://github.com/user-attachments/assets/6142f166-f254-47b5-9853-5f50a63c10fb" />
 <img width="101" height="57" alt="blue-red" src="https://github.com/user-attachments/assets/96edd1cc-0079-40d3-81ab-13450c60b7f7" />
 <img width="99" height="56" alt="purpl" src="https://github.com/user-attachments/assets/3ff10f12-1071-4010-be23-65e462c34a10" />
