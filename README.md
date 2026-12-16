@@ -31,7 +31,6 @@ literally just a collection of stamps
 <img width="99" height="56" alt="greennnnn dark green" src="https://github.com/user-attachments/assets/108fb13d-3ffe-4b77-ba3b-0f46559f328f" />
 <img width="99" height="56" alt="blue green" src="https://github.com/user-attachments/assets/ac14a141-8161-4d05-94a6-183195519fe1" />
 <img width="99" height="55" alt="blu yellow" src="https://github.com/user-attachments/assets/70aab1c2-7a4d-44c6-9880-c188838acdad" />
-<img width="101" height="57" alt="blue-red" src="https://github.com/user-attachments/assets/ca25f852-13a4-45d5-9053-356fa8916247" />
 <img width="99" height="56" alt="blue" src="https://github.com/user-attachments/assets/021b70a0-151b-4b21-ac12-a5c223c8e946" />
 <img width="99" height="56" alt="bue" src="https://github.com/user-attachments/assets/33112c0f-5d22-4965-8824-27a79ef2ef68" />
 <img width="99" height="56" alt="bue" src="https://github.com/user-attachments/assets/fe5d1b02-3c2f-4d8c-94e7-395ec81560b9" />
