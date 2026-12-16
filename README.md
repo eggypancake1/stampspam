@@ -1,6 +1,7 @@
 
 # stampspam
-literally just a collection of stamps
+literally just a collection of stamps that resonate with me
+none made by me! take if you want!
 
 
 
