@@ -4,7 +4,8 @@ literally just a collection of stamps that resonate with me (none made by me, ta
 
 
 
-
+<img width="97" height="57" alt="13" src="https://github.com/user-attachments/assets/181a56e6-038d-4c9c-94d9-6ce1c599b9c7" />
+<img width="97" height="57" alt="14" src="https://github.com/user-attachments/assets/640129d1-288d-4b7d-b2b4-2bf965e0a740" />
 <img width="99" height="56" alt="kirby" src="https://github.com/user-attachments/assets/4d56fe09-ea57-4eac-b5d3-852d40ea3961" />
 <img width="99" height="56" alt="crab" src="https://github.com/user-attachments/assets/b3601af8-559c-42ea-b564-5874d31acace" />
 <img width="99" height="57" alt="mushroom" src="https://github.com/user-attachments/assets/5de2afa2-402f-45d0-8048-cd098a506204" />
